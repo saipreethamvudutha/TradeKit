@@ -1,0 +1,63 @@
+[build-system]
+requires      = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name        = "tradekit"
+version     = "1.0.0"
+description = "Unified market data and order execution for stocks and crypto"
+readme      = "README.md"
+license     = { text = "MIT" }
+authors     = [{ name = "Sai Preetham Vudutha" }]
+requires-python = ">=3.8"
+
+keywords = [
+    "trading", "stocks", "crypto", "finance",
+    "alpaca", "ccxt", "yfinance", "market-data",
+]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+dependencies = [
+    "ccxt>=4.4.0",
+    "yfinance>=0.2.0",
+    "requests>=2.31.0",
+    "rich>=13.0.0",
+    "pandas>=1.5.0",
+    "numpy>=1.24.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+]
+
+[project.scripts]
+tradekit = "main:main"
+
+[project.urls]
+Homepage   = "https://github.com/saipreethamvudutha/TradeKit"
+Repository = "https://github.com/saipreethamvudutha/TradeKit"
+Issues     = "https://github.com/saipreethamvudutha/TradeKit/issues"
+
+[tool.pytest.ini_options]
+testpaths    = ["tests"]
+addopts      = "-v --tb=short"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["tradekit*"]

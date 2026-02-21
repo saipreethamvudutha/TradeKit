@@ -1,0 +1,23 @@
+# TradeKit dependencies
+# Install with: pip install -r requirements.txt
+
+# ── crypto data & orders ──────────────────────────────────────────────────────
+ccxt>=4.4.0              # 100+ crypto exchange support (Binance, Coinbase, Kraken…)
+
+# ── stock data ────────────────────────────────────────────────────────────────
+yfinance>=0.2.0          # Yahoo Finance stock data (free, no API key)
+requests>=2.31.0         # Alpaca REST API (data + orders)
+
+# ── display ───────────────────────────────────────────────────────────────────
+rich>=13.0.0             # beautiful terminal output (tables, panels, colors)
+
+# ── data processing ───────────────────────────────────────────────────────────
+pandas>=1.5.0            # DataFrame support (yfinance returns DataFrames)
+numpy>=1.24.0            # numeric operations
+
+# ── optional: env file loading ────────────────────────────────────────────────
+python-dotenv>=1.0.0     # load .env files automatically
+
+# ── testing ───────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+pytest-cov>=4.1.0
